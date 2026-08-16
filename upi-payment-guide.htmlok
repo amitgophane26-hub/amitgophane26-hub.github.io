@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>UPI Payment Guide - How to Send & Receive Money Using UPI</title>
+
+<meta name="description" content="Learn how to make UPI payments, send and receive money, scan QR codes, use a UPI ID and stay safe while making digital payments in India.">
+
+<meta name="robots" content="index, follow">
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#f5f7fb;
+  color:#222;
+  line-height:1.6;
+}
+
+.header{
+  background:linear-gradient(135deg,#673ab7,#2196f3);
+  color:white;
+  text-align:center;
+  padding:35px 15px;
+}
+
+.header h1{
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+.container{
+  max-width:700px;
+  margin:25px auto;
+  padding:0 15px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  margin-bottom:18px;
+  border-radius:16px;
+  box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.card h2{
+  margin-bottom:12px;
+}
+
+.card h3{
+  margin-top:15px;
+  margin-bottom:6px;
+}
+
+.step{
+  background:#f1f3f5;
+  padding:14px;
+  border-radius:10px;
+  margin:10px 0;
+}
+
+.note{
+  background:#fff8e1;
+  border-left:4px solid #ffb300;
+  padding:13px;
+  border-radius:8px;
+  font-size:14px;
+}
+
+.safe{
+  background:#e8f5e9;
+  border-left:4px solid #2e7d32;
+  padding:13px;
+  border-radius:8px;
+}
+
+.btn{
+  display:block;
+  background:#673ab7;
+  color:white;
+  text-decoration:none;
+  text-align:center;
+  padding:12px;
+  border-radius:10px;
+  margin-top:15px;
+  font-weight:bold;
+}
+
+.footer{
+  text-align:center;
+  color:#777;
+  font-size:12px;
+  padding:25px 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1>📱 UPI Payment Guide</h1>
+<p>Learn how to send, receive and make UPI payments safely</p>
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>What is UPI?</h2>
+
+<p>
+UPI stands for Unified Payments Interface. It allows users
+to transfer money directly between supported bank accounts
+using a UPI-enabled application.
+</p>
+
+<p>
+UPI can be used for sending money, receiving money, paying
+shops, scanning QR codes, recharges and eligible bill payments.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>💸 How to Send Money Using UPI</h2>
+
+<div class="step">
+<b>Step 1:</b> Open your preferred UPI application.
+</div>
+
+<div class="step">
+<b>Step 2:</b> Choose the option to send or pay money.
+</div>
+
+<div class="step">
+<b>Step 3:</b> Enter the recipient's UPI ID, mobile number
+or scan their QR code.
+</div>
+
+<div class="step">
+<b>Step 4:</b> Enter the amount and check the recipient details.
+</div>
+
+<div class="step">
+<b>Step 5:</b> Confirm the payment and enter your UPI PIN
+when required.
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>📥 How to Receive Money</h2>
+
+<p>
+To receive money, you can provide your UPI ID or display your
+UPI QR code to the person who wants to pay you.
+</p>
+
+<p>
+The sender completes the payment from their UPI application.
+You should verify the payment in your bank or UPI app rather
+than relying only on a screenshot sent by someone.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>📷 How to Pay by Scanning a QR Code</h2>
+
+<div class="step">
+<b>1.</b> Open your UPI app and select the QR scanner.
+</div>
+
+<div class="step">
+<b>2.</b> Scan the merchant's or recipient's QR code.
+</div>
+
+<div class="step">
+<b>3.</b> Check the displayed recipient name carefully.
+</div>
+
+<div class="step">
+<b>4.</b> Enter the correct amount.
+</div>
+
+<div class="step">
+<b>5.</b> Complete the payment using your UPI PIN if requested.
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>🆔 What is a UPI ID?</h2>
+
+<p>
+A UPI ID is an address used to send and receive money through
+UPI without sharing your bank account number.
+</p>
+
+<p>
+The exact format of a UPI ID can vary depending on the UPI
+application or bank.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>🔐 UPI Safety Tips</h2>
+
+<div class="safe">
+
+<p>✅ Never share your UPI PIN with anyone.</p>
+
+<p>✅ Check the recipient's name before approving a payment.</p>
+
+<p>✅ Remember that entering your UPI PIN normally authorises
+a payment from your account.</p>
+
+<p>✅ Do not install unknown apps because someone asks you to.</p>
+
+<p>✅ Do not trust payment screenshots as proof of payment.
+Check your own bank or UPI app.</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>❓ Frequently Asked Questions</h2>
+
+<h3>Can UPI be used 24x7?</h3>
+<p>
+UPI is designed for instant digital payments and is generally
+available around the clock, subject to service availability
+and applicable limits.
+</p>
+
+<h3>Can I receive money without sharing my bank account number?</h3>
+<p>
+Yes. You can generally receive money using your UPI ID or
+UPI QR code.
+</p>
+
+<h3>Should I share my UPI PIN to receive money?</h3>
+<p>
+No. You should never share your UPI PIN with another person.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Popular UPI Apps</h2>
+
+<p>
+You can compare popular UPI applications and their features
+on our UPI apps guide.
+</p>
+
+<a class="btn"
+href="https://amitgophane26-hub.github.io/best-upi-apps.html">
+Compare UPI Apps →
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h2>⚠️ Important</h2>
+
+<div class="note">
+UPI features, transaction limits and availability can vary
+between banks and payment applications. Always follow the
+latest instructions shown by your bank or UPI app.
+</div>
+
+</div>
+
+</div>
+
+
+<div class="footer">
+© 2026 UPI Offers<br>
+Information is provided for general informational purposes.
+</div>
+
+</body>
+</html>
