@@ -3,97 +3,111 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>UPI Offers - Cashback & Rewards</title>
+<title>UPI Cashback & Referral Offers</title>
 
 <style>
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:Arial,sans-serif;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f6fb;
-    color: #222;
+body{
+  background:#f5f7fb;
+  color:#222;
 }
 
-.header {
-    background: linear-gradient(135deg, #111827, #2563eb);
-    color: white;
-    text-align: center;
-    padding: 35px 20px;
+.header{
+  background:linear-gradient(135deg,#673ab7,#2196f3);
+  color:white;
+  text-align:center;
+  padding:35px 15px;
 }
 
-.header h1 {
-    font-size: 30px;
-    margin-bottom: 10px;
+.header h1{
+  font-size:28px;
+  margin-bottom:10px;
 }
 
-.header p {
-    font-size: 15px;
-    opacity: 0.9;
+.header p{
+  font-size:15px;
 }
 
-.container {
-    max-width: 600px;
-    margin: 25px auto;
-    padding: 0 15px;
+.container{
+  max-width:650px;
+  margin:25px auto;
+  padding:0 15px;
 }
 
-.card {
-    background: white;
-    border-radius: 18px;
-    padding: 20px;
-    margin-bottom: 16px;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+.note{
+  background:#fff8e1;
+  border-left:4px solid #ffb300;
+  padding:12px;
+  margin-bottom:20px;
+  border-radius:8px;
+  font-size:13px;
+  line-height:1.5;
 }
 
-.app-name {
-    font-size: 22px;
-    font-weight: bold;
-    margin-bottom: 8px;
+.offer{
+  background:white;
+  border-radius:16px;
+  margin-bottom:18px;
+  padding:20px;
+  box-shadow:0 4px 15px rgba(0,0,0,.08);
 }
 
-.offer {
-    font-size: 15px;
-    color: #555;
-    line-height: 1.5;
-    margin-bottom: 15px;
+.app-name{
+  font-size:22px;
+  font-weight:bold;
+  margin-bottom:8px;
 }
 
-.btn {
-    display: block;
-    width: 100%;
-    text-align: center;
-    background: #2563eb;
-    color: white;
-    text-decoration: none;
-    padding: 13px;
-    border-radius: 10px;
-    font-weight: bold;
-    font-size: 16px;
+.reward{
+  color:#16833b;
+  font-weight:bold;
+  font-size:17px;
+  margin-bottom:8px;
 }
 
-.btn:hover {
-    opacity: 0.9;
+.description{
+  color:#555;
+  font-size:14px;
+  line-height:1.5;
+  margin-bottom:15px;
 }
 
-.code {
-    background: #f1f5f9;
-    padding: 8px;
-    border-radius: 8px;
-    margin-bottom: 12px;
-    font-size: 14px;
+.code{
+  background:#f1f3f5;
+  padding:10px;
+  border-radius:8px;
+  margin-bottom:12px;
+  font-size:14px;
 }
 
-.footer {
-    text-align: center;
-    color: #777;
-    font-size: 12px;
-    padding: 25px 15px;
-    line-height: 1.5;
+.join-btn{
+  display:block;
+  width:100%;
+  text-align:center;
+  background:#673ab7;
+  color:white;
+  text-decoration:none;
+  padding:13px;
+  border-radius:10px;
+  font-size:16px;
+  font-weight:bold;
+}
+
+.join-btn:hover{
+  opacity:.9;
+}
+
+.footer{
+  text-align:center;
+  padding:25px 15px;
+  color:#777;
+  font-size:12px;
 }
 </style>
 </head>
@@ -101,92 +115,102 @@ body {
 <body>
 
 <div class="header">
-    <h1>💰 UPI Cashback Offers</h1>
-    <p>Choose an app and claim the available referral offer</p>
+<h1>💰 UPI Cashback & Referral Offers</h1>
+<p>Find UPI apps & available referral benefits</p>
 </div>
 
 <div class="container">
 
-    <!-- Paytm -->
-    <div class="card">
-        <div class="app-name">💙 Paytm</div>
-        <div class="offer">
-            Get up to ₹100 cashback + ₹50 recharge voucher on your first eligible UPI payment of ₹10 or more.
-        </div>
-        <div class="code">
-            Invite Code: <b>9022409613</b>
-        </div>
-        <a class="btn" href="https://p.paytm.me/xCTH/n0e4eenb?utmt=081610" target="_blank">
-            Join Paytm →
-        </a>
-    </div>
+<div class="note">
+⚠️ Cashback and referral offers depend on each app's
+eligibility and current terms.
+</div>
 
-    <!-- PhonePe -->
-    <div class="card">
-        <div class="app-name">💜 PhonePe</div>
-        <div class="offer">
-            Join PhonePe using the referral link and check the current reward available to you.
-        </div>
-        <a class="btn" href="https://phon.pe/5tzzramw" target="_blank">
-            Join PhonePe →
-        </a>
-    </div>
+<!-- PAYTM -->
+<div class="offer">
+<div class="app-name">💙 Paytm</div>
+<div class="reward">🎁 Up to ₹100 Cashback + ₹50 Voucher</div>
+<div class="description">
+Join Paytm using the referral link and complete the required
+eligible UPI payment.
+</div>
+<div class="code"><b>Referral Code:</b> 9022409613</div>
+<a class="join-btn"
+href="https://p.paytm.me/xCTH/n0e4eenb?utmt=081610"
+target="_blank">JOIN PAYTM →</a>
+</div>
 
-    <!-- Super.money -->
-    <div class="card">
-        <div class="app-name">🟢 Super.money</div>
-        <div class="offer">
-            Get up to 5% cashback on eligible UPI payments. Referral offer may provide cashback after the qualifying payment.
-        </div>
-        <a class="btn" href="https://link.super.money/yFo7PdEMp5b" target="_blank">
-            Join Super.money →
-        </a>
-    </div>
+<!-- PHONEPE -->
+<div class="offer">
+<div class="app-name">💜 PhonePe</div>
+<div class="reward">🎁 Referral Offer</div>
+<div class="description">
+Join PhonePe using the referral link and check the available
+offer for your account.
+</div>
+<a class="join-btn"
+href="https://phon.pe/5tzzramw"
+target="_blank">JOIN PHONEPE →</a>
+</div>
 
-    <!-- Google Pay -->
-    <div class="card">
-        <div class="app-name">🔵 Google Pay</div>
-        <div class="offer">
-            Earn ₹21 on your first payment if you're new or haven't used Google Pay for the last 90 days.
-        </div>
-        <a class="btn" href="https://gpay.app.goo.gl/invite-ag2l866" target="_blank">
-            Join Google Pay →
-        </a>
-    </div>
+<!-- SUPER MONEY -->
+<div class="offer">
+<div class="app-name">🟢 super.money</div>
+<div class="reward">💰 Up to 5% Cashback</div>
+<div class="description">
+Join super.money using the referral link and check the current
+cashback eligibility.
+</div>
+<a class="join-btn"
+href="https://link.super.money/yFo7PdEMp5b"
+target="_blank">JOIN SUPER.MONEY →</a>
+</div>
 
-    <!-- Navi -->
-    <div class="card">
-        <div class="app-name">🟠 Navi UPI</div>
-        <div class="offer">
-            Get ₹5 cashback on your first eligible payment using the referral link.
-        </div>
-        <a class="btn" href="https://r.navi.com/n36jOD" target="_blank">
-            Join Navi →
-        </a>
-    </div>
+<!-- GOOGLE PAY -->
+<div class="offer">
+<div class="app-name">🔵 Google Pay</div>
+<div class="reward">🎁 Up to ₹21 Reward</div>
+<div class="description">
+Eligible new or returning users can use the referral link and
+complete the required payment.
+</div>
+<a class="join-btn"
+href="https://gpay.app.goo.gl/invite-ag2l866"
+target="_blank">JOIN GOOGLE PAY →</a>
+</div>
 
-    <!-- BHIM -->
-    <div class="card">
-        <div class="app-name">🟣 BHIM</div>
-        <div class="offer">
-            Register with the referral code and start making UPI payments, recharges and bill payments.
-        </div>
-        <div class="code">
-            Referral Code: <b>SbwYji</b>
-        </div>
-        <a class="btn" href="https://bhimnpci.page.link/app" target="_blank">
-            Join BHIM →
-        </a>
-    </div>
+<!-- NAVI -->
+<div class="offer">
+<div class="app-name">🔷 Navi</div>
+<div class="reward">🎁 ₹5 Cashback on First Payment</div>
+<div class="description">
+Join Navi using the referral link and complete the required
+first payment if eligible.
+</div>
+<a class="join-btn"
+href="https://r.navi.com/n36jOD"
+target="_blank">JOIN NAVI →</a>
+</div>
+
+<!-- BHIM -->
+<div class="offer">
+<div class="app-name">🟠 BHIM UPI</div>
+<div class="reward">🎁 Referral Offer</div>
+<div class="description">
+Register using the referral code and check the current
+referral benefit.
+</div>
+<div class="code"><b>Referral Code:</b> SbwYji</div>
+<a class="join-btn"
+href="https://bhimnpci.page.link/app"
+target="_blank">JOIN BHIM →</a>
+</div>
 
 </div>
 
 <div class="footer">
-    Offers and rewards are subject to each app's eligibility criteria,
-    terms and conditions. Rewards are not guaranteed unless stated by
-    the respective app.
-    <br><br>
-    © 2026 UPI Offers
+© 2026 UPI Cashback & Referral Offers<br>
+Offers may change according to respective apps.
 </div>
 
 </body>
